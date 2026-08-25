@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mariben Piscinas | Projetos de Piscinas que Transformam Ambientes | Josi CCB</title>
+<meta name="description" content="Mariben Piscinas - Especialista em aquecimento de piscinas e banheiras. Projetos de piscinas que transformam ambientes. Empresário e Mentor de Piscineiros. Vendas, Gestão e Lucro.">
+<meta name="keywords" content="piscina, aquecimento piscina, banheira, projeto piscina, construção piscina, Mariben Piscinas, Josi">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['Montserrat','sans-serif'], display: ['Playfair Display','serif'] },
+      colors: {
+        mariben: {
+          50: '#eff6ff', 100: '#dbeafe', 500: '#0ea5e9', 600: '#0284c7', 700: '#0369a1',
+          900: '#0c4a6e', dark: '#021a2b'
+        },
+        aqua: '#00d4ff',
+        gold: '#c5a059'
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+html{scroll-behavior:smooth}
+.glass{backdrop-filter:blur(12px);background:rgba(255,255,255,.85)}
+.hero-gradient{background:linear-gradient(180deg, rgba(2,26,43,.75) 0%, rgba(2,26,43,.55) 45%, rgba(2,26,43,.85) 100%)}
+.text-gradient{background:linear-gradient(90deg,#00d4ff,#38bdf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.shimmer{position:relative;overflow:hidden}
+.shimmer::after{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);animation:shimmer 3s infinite}
+@keyframes shimmer{100%{left:100%}}
+.reveal{opacity:0;transform:translateY(16px);transition:.6s ease}
+.reveal.active{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body class="font-sans text-slate-800 antialiased bg-white selection:bg-mariben-600 selection:text-white">
+
+<!-- TOP BAR -->
+<div class="bg-mariben-dark text-white text-xs md:text-sm py-2 px-4">
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+    <div class="flex items-center gap-4">
+      <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-aqua"></i> Atendemos toda região • Projetos sob medida</span>
+      <span class="hidden md:flex items-center gap-1.5"><i class="fa-solid fa-award text-gold"></i> Membro BNI Valor</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="https://instagram.com/maribenpiscinas" target="_blank" class="hover:text-aqua transition flex items-center gap-1.5"><i class="fa-brands fa-instagram"></i> @maribenpiscinas</a>
+      <span class="hidden sm:inline opacity-30">|</span>
+      <a href="https://wa.me/5511999999999?text=Olá%20Josi!%20Vim%20pelo%20site%20da%20Mariben%20Piscinas%20e%20quero%20um%20orçamento." target="_blank" class="hidden sm:flex items-center gap-1.5 hover:text-aqua transition"><i class="fa-brands fa-whatsapp text-green-400"></i> WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header id="header" class="sticky top-0 z-50 glass border-b border-slate-200/60 transition-all">
+  <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 flex items-center justify-between gap-4">
+    <a href="#" class="flex items-center gap-3">
+      <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-mariben-600 to-mariben-900 flex items-center justify-center text-white font-display font-bold text-lg shadow-lg">M</div>
+      <div class="leading-tight">
+        <div class="font-display font-extrabold text-[19px] tracking-tight text-mariben-dark">MARIBEN<span class="text-mariben-600">PISCINAS</span></div>
+        <div class="text-[10px] tracking-[0.2em] font-semibold text-slate-500 -mt-1">JOSI • CCB • ESPECIALISTA</div>
+      </div>
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+      <a href="#servicos" class="hover:text-mariben-600 transition">Serviços</a>
+      <a href="#aquecimento" class="hover:text-mariben-600 transition">Aquecimento</a>
+      <a href="#projetos" class="hover:text-mariben-600 transition">Projetos</a>
+      <a href="#sobre" class="hover:text-mariben-600 transition">Sobre Josi</a>
+      <a href="#mentoria" class="hover:text-mariben-600 transition">Mentoria</a>
+      <a href="#contato" class="hover:text-mariben-600 transition">Contato</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="https://wa.me/5511999999999?text=Olá%20Josi!%20Vim%20pelo%20site%20da%20Mariben%20Piscinas%20e%20quero%20um%20orçamento." target="_blank" class="hidden md:inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#128C7E] text-white font-semibold px-5 py-2.5 rounded-full text-sm transition shadow-md">
+        <i class="fa-brands fa-whatsapp text-base"></i> Orçamento no WhatsApp
+      </a>
+      <button id="menuBtn" class="lg:hidden w-10 h-10 rounded-xl bg-slate-900 text-white flex items-center justify-center"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-200 bg-white">
+    <nav class="px-4 py-4 flex flex-col gap-3 text-sm font-medium">
+      <a href="#servicos" class="py-2 border-b border-slate-100">Serviços</a>
+      <a href="#aquecimento" class="py-2 border-b border-slate-100">Aquecimento</a>
+      <a href="#projetos" class="py-2 border-b border-slate-100">Projetos</a>
+      <a href="#sobre" class="py-2 border-b border-slate-100">Sobre Josi</a>
+      <a href="#mentoria" class="py-2 border-b border-slate-100">Mentoria para Piscineiros</a>
+      <a href="#contato" class="py-2">Contato</a>
+      <a href="https://wa.me/5511999999999?text=Olá%20Josi!%20Quero%20um%20orçamento." target="_blank" class="mt-2 bg-[#25D366] text-white text-center py-3 rounded-xl font-bold"><i class="fa-brands fa-whatsapp mr-2"></i>Solicitar Orçamento</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative min-h-[88vh] flex items-center overflow-hidden">
+  <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1920&q=80&auto=format&fit=crop" alt="Piscina de luxo" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 hero-gradient"></div>
+  <!-- decorative -->
+  <div class="absolute -top-24 -right-24 w-[520px] h-[520px] bg-aqua/20 rounded-full blur-[90px] pointer-events-none"></div>
+  <div class="absolute -bottom-32 -left-32 w-[640px] h-[640px] bg-mariben-600/25 rounded-full blur-[100px] pointer-events-none"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-20 w-full grid lg:grid-cols-[1.15fr_.85fr] gap-8 items-center">
+    <div class="text-white">
+      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wide">
+        <span class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></span> AGENDA ABERTA PARA PROJETOS 2026
+        <span class="hidden sm:inline opacity-60">•</span> <span class="hidden sm:inline text-aqua">Aquecimento com até 40% de economia</span>
+      </div>
+      <h1 class="font-display font-extrabold text-[34px] md:text-[54px] leading-[0.95] mt-5">
+        Projetos de Piscinas<br>
+        <span class="text-gradient">que transformam</span><br>
+        ambientes
+      </h1>
+      <p class="mt-4 text-[16px] md:text-lg text-white/80 max-w-xl leading-relaxed">Especialista em <strong class="text-white">aquecimento de piscinas e banheiras</strong>. Da concepção ao acabamento, criamos lazer, valorização e bem-estar para sua família — com tecnologia, garantia e acabamento impecável.</p>
+
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="https://wa.me/5511999999999?text=Olá%20Josi!%20Quero%20um%20projeto%20de%20piscina%20aquecida." target="_blank" class="inline-flex items-center gap-2.5 bg-aqua hover:bg-white text-mariben-dark font-extrabold px-7 py-4 rounded-full text-[15px] shadow-xl transition shimmer">
+          <i class="fa-brands fa-whatsapp text-xl"></i> Quero meu projeto agora
+        </a>
+        <a href="#projetos" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur border border-white/30 text-white font-semibold px-7 py-4 rounded-full text-[15px] transition">
+          <i class="fa-solid fa-images"></i> Ver projetos reais
+        </a>
+      </div>
+
+      <div class="mt-8 flex flex-wrap items-center gap-6 text-sm">
+        <div class="flex -space-x-2">
+          <img src="https://i.pravatar.cc/100?img=12" class="w-8 h-8 rounded-full border-2 border-white object-cover">
+          <img src="https://i.pravatar.cc/100?img=15" class="w-8 h-8 rounded-full border-2 border-white object-cover">
+          <img src="https://i.pravatar.cc/100?img=32" class="w-8 h-8 rounded-full border-2 border-white object-cover">
+          <div class="w-8 h-8 rounded-full bg-gold border-2 border-white flex items-center justify-center text-[10px] font-bold text-white">+500</div>
+        </div>
+        <div class="text-white/90">
+          <div class="flex items-center gap-1 text-amber-400 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <span class="text-white ml-1 font-semibold">4,9/5</span></div>
+          <div class="text-xs text-white/70 -mt-0.5">+500 famílias satisfeitas • 1.477 posts no Instagram</div>
+        </div>
+        <div class="hidden md:flex items-center gap-2 text-white/70 text-xs border-l border-white/20 pl-6">
+          <i class="fa-solid fa-shield-halved text-emerald-400"></i> Garantia estendida<br>e pós-venda
+        </div>
+      </div>
+    </div>
+
+    <!-- FORM CARD -->
+    <div class="bg-white rounded-[24px] shadow-2xl p-6 md:p-7 relative">
+      <div class="absolute -top-3 -right-3 bg-mariben-dark text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg rotate-2">Resposta em até 15 min</div>
+      <h3 class="font-display font-bold text-xl text-mariben-dark leading-tight">Solicite seu orçamento<br>gratuito em 1 minuto</h3>
+      <p class="text-sm text-slate-500 mt-1.5">Sem compromisso. Atendimento direto com o Josi.</p>
+      <form id="leadForm" class="mt-5 space-y-3">
+        <div>
+          <label class="text-xs font-semibold text-slate-600">Seu nome</label>
+          <input required type="text" placeholder="Ex: Carlos Oliveira" class="mt-1 w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-mariben-500/30 focus:border-mariben-500">
+        </div>
+        <div>
+          <label class="text-xs font-semibold text-slate-600">WhatsApp</label>
+          <input required type="tel" placeholder="(11) 9 9999-9999" class="mt-1 w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-mariben-500/30 focus:border-mariben-500">
+        </div>
+        <div>
+          <label class="text-xs font-semibold text-slate-600">O que você precisa?</label>
+          <select class="mt-1 w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-mariben-500/30 focus:border-mariben-500">
+            <option>Projeto completo de piscina</option>
+            <option>Aquecimento de piscina existente</option>
+            <option>Banheira / Spa</option>
+            <option>Reforma / Modernização</option>
+            <option>Mentoria para piscineiros</option>
+          </select>
+        </div>
+        <div>
+          <label class="text-xs font-semibold text-slate-600">Cidade / Bairro</label>
+          <input type="text" placeholder="Ex: São Paulo - Morumbi" class="mt-1 w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-mariben-500/30 focus:border-mariben-500">
+        </div>
+        <button type="submit" class="w-full bg-mariben-600 hover:bg-mariben-700 text-white font-bold py-3.5 rounded-xl shadow-lg transition flex items-center justify-center gap-2">
+          <i class="fa-brands fa-whatsapp"></i> Enviar para o WhatsApp do Josi
+        </button>
+        <p class="text-[11px] text-center text-slate-400">Ao enviar, você concorda em ser contatado via WhatsApp. Sem spam.</p>
+      </form>
+      <div class="mt-4 flex items-center justify-center gap-4 text-[11px] font-semibold text-slate-500">
+        <span class="flex items-center gap-1"><i class="fa-solid fa-check text-emerald-500"></i> Orçamento grátis</span>
+        <span class="flex items-center gap-1"><i class="fa-solid fa-check text-emerald-500"></i> Visita técnica</span>
+        <span class="flex items-center gap-1"><i class="fa-solid fa-check text-emerald-500"></i> 12x no cartão</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF BAR -->
+<section class="bg-white border-y border-slate-100 py-6">
+  <div class="max-w-7xl mx-auto px-4 md:px-6 flex flex-wrap items-center justify-between gap-6">
+    <div class="flex items-center gap-8 flex-wrap">
+      <div class="text-center">
+        <div class="font-display font-extrabold text-2xl text-mariben-dark">9.236+</div>
+        <div class="text-[11px] tracking-widest font-semibold text-slate-500 -mt-1">SEGUIDORES</div>
+      </div>
+      <div class="w-px h-10 bg-slate-200 hidden sm:block"></div>
+      <div class="text-center">
+        <div class="font-display font-extrabold text-2xl text-mariben-dark">1.477</div>
+        <div class="text-[11px] tracking-widest font-semibold text-slate-500 -mt-1">PROJETOS POSTADOS</div>
+      </div>
+      <div class="w-px h-10 bg-slate-200 hidden sm:block"></div>
+      <div class="text-center">
+        <div class="font-display font-extrabold text-2xl text-mariben-dark">+15</div>
+        <div class="text-[11px] tracking-widest font-semibold text-slate-500 -mt-1">ANOS DE EXPERIÊNCIA</div>
+      </div>
+    </div>
+    <div class="flex items-center gap-3 text-sm text-slate-600">
+      <span class="hidden md:inline font-medium">Confiança de quem já transformou o quintal em resort:</span>
+      <div class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-full bg-slate-900 text-white grid place-items-center text-xs font-bold">G</span>
+        <span class="font-semibold">Google 4,9 ★★★★★</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="py-16 md:py-20 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 md:px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 bg-mariben-600/10 text-mariben-700 font-bold text-xs tracking-widest px-3 py-1.5 rounded-full">NOSSOS SERVIÇOS</div>
+      <h2 class="font-display font-extrabold text-[30px] md:text-[40px] leading-tight text-mariben-dark mt-3">Tudo para sua piscina,<br> do zero ao mergulho</h2>
+      <p class="text-slate-600 mt-3">Projeto, obra, aquecimento e acabamento com um único especialista. Você não precisa coordenar pedreiro, encanador e eletricista — a Mariben cuida de tudo.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 mt-10">
+      <!-- card -->
+      <div class="bg-white rounded-[20px] p-6 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition group">
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-sky-500 to-blue-700 text-white grid place-items-center text-xl shadow-md group-hover:scale-105 transition"><i class="fa-solid fa-drafting-compass"></i></div>
+        <h3 class="font-bold text-lg mt-4 text-mariben-dark">Projetos Sob Medida</h3>
+        <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Piscinas que se encaixam no seu terreno e estilo: modernas, com borda infinita, prainha, spa integrado e iluminação cênica.</p>
+        <ul class="mt-3 space-y-1.5 text-sm text-slate-700">
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> 3D realista antes da obra</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Aproveitamento máximo do espaço</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-[20px] p-6 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition group ring-2 ring-aqua/20 relative">
+        <div class="absolute -top-3 left-6 bg-aqua text-mariben-dark text-[11px] font-extrabold px-3 py-1 rounded-full">MAIS PROCURADO 🔥</div>
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500 to-red-600 text-white grid place-items-center text-xl shadow-md group-hover:scale-105 transition"><i class="fa-solid fa-fire"></i></div>
+        <h3 class="font-bold text-lg mt-4 text-mariben-dark">Aquecimento Especialista</h3>
+        <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Nossa especialidade. Bomba de calor, trocador, solar e automação para usar a piscina o ano inteiro gastando menos.</p>
+        <ul class="mt-3 space-y-1.5 text-sm text-slate-700">
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Até 40% mais econômico</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Água a 32°C mesmo no inverno</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-[20px] p-6 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition group">
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-violet-500 to-indigo-700 text-white grid place-items-center text-xl shadow-md group-hover:scale-105 transition"><i class="fa-solid fa-hot-tub-person"></i></div>
+        <h3 class="font-bold text-lg mt-4 text-mariben-dark">Banheiras & Spas</h3>
+        <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Banheiras, ofurôs e spas com hidromassagem, cromoterapia e aquecimento inteligente para relaxar todo dia.</p>
+        <ul class="mt-3 space-y-1.5 text-sm text-slate-700">
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Instalação completa</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Modelos para área interna e externa</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-[20px] p-6 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition group">
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 text-white grid place-items-center text-xl shadow-md group-hover:scale-105 transition"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <h3 class="font-bold text-lg mt-4 text-mariben-dark">Construção & Reforma</h3>
+        <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Do alicerce ao revestimento com equipe própria, cronograma e garantia. Reformamos piscinas antigas e deixamos novas.</p>
+        <ul class="mt-3 space-y-1.5 text-sm text-slate-700">
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Vinil, pastilha, porcelanato e pedra</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Obra limpa e com prazo</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-[20px] p-6 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition group">
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 text-white grid place-items-center text-xl shadow-md group-hover:scale-105 transition"><i class="fa-solid fa-lightbulb"></i></div>
+        <h3 class="font-bold text-lg mt-4 text-mariben-dark">Iluminação & Automação</h3>
+        <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">LED RGB, cascatas, automação via app e tratamento com ozônio/sal para água cristalina sem esforço.</p>
+        <ul class="mt-3 space-y-1.5 text-sm text-slate-700">
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Controle pelo celular</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Economia de produtos químicos</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-[20px] p-6 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition group">
+        <div class="w-12 h-12 rounded-xl bg-slate-900 text-white grid place-items-center text-xl shadow-md group-hover:scale-105 transition"><i class="fa-solid fa-handshake"></i></div>
+        <h3 class="font-bold text-lg mt-4 text-mariben-dark">Pós-venda e Manutenção</h3>
+        <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Suporte contínuo, orientação de uso, limpeza e manutenção preventiva para sua piscina sempre perfeita.</p>
+        <ul class="mt-3 space-y-1.5 text-sm text-slate-700">
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Atendimento rápido via WhatsApp</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i> Rede de parceiros homologados</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AQUECIMENTO DESTAQUE -->
+<section id="aquecimento" class="py-16 md:py-20 bg-mariben-dark text-white relative overflow-hidden">
+  <div class="absolute inset-0 opacity-20" style="background: radial-gradient(600px 300px at 80% 20%, #00d4ff 0%, transparent 60%), radial-gradient(700px 400px at 10% 80%, #0284c7 0%, transparent 60%)"></div>
+  <div class="relative max-w-7xl mx-auto px-4 md:px-6 grid lg:grid-cols-2 gap-10 items-center">
+    <div>
+      <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 text-xs font-bold tracking-widest"><i class="fa-solid fa-fire text-orange-400"></i> ESPECIALISTA EM AQUECIMENTO</div>
+      <h2 class="font-display font-extrabold text-[28px] md:text-[40px] leading-tight mt-4">Use sua piscina<br><span class="text-aqua">o ano inteiro.</span><br>Inverno? Que inverno?</h2>
+      <p class="text-white/70 mt-4 leading-relaxed">Chega de piscina parada 6 meses por ano. Com o sistema certo, você mantém a água entre 28°C e 32°C mesmo nos dias frios — gastando menos que um chuveiro elétrico.</p>
+
+      <div class="grid grid-cols-3 gap-4 mt-8">
+        <div class="bg-white/10 backdrop-blur border border-white/10 rounded-2xl p-4 text-center">
+          <div class="text-2xl font-extrabold text-aqua">40%</div>
+          <div class="text-xs text-white/70 leading-tight">menos consumo<br>vs resistência</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur border border-white/10 rounded-2xl p-4 text-center">
+          <div class="text-2xl font-extrabold text-aqua">32°C</div>
+          <div class="text-xs text-white/70 leading-tight">água quentinha<br>todo dia</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur border border-white/10 rounded-2xl p-4 text-center">
+          <div class="text-2xl font-extrabold text-aqua">12x</div>
+          <div class="text-xs text-white/70 leading-tight">facilidade<br>no pagamento</div>
+        </div>
+      </div>
+
+      <div class="mt-8 space-y-3 text-sm">
+        <div class="flex gap-3"><span class="w-8 h-8 rounded-full bg-emerald-500 grid place-items-center shrink-0"><i class="fa-solid fa-check text-xs"></i></span><div><strong>Bomba de calor inverter:</strong> silenciosa, econômica e durável (até 15 anos).</div></div>
+        <div class="flex gap-3"><span class="w-8 h-8 rounded-full bg-emerald-500 grid place-items-center shrink-0"><i class="fa-solid fa-check text-xs"></i></span><div><strong>Aquecimento solar + capa térmica:</strong> combinação perfeita para custo quase zero.</div></div>
+        <div class="flex gap-3"><span class="w-8 h-8 rounded-full bg-emerald-500 grid place-items-center shrink-0"><i class="fa-solid fa-check text-xs"></i></span><div><strong>Automação total:</strong> liga/desliga sozinho, controla pelo celular.</div></div>
+      </div>
+
+      <a href="https://wa.me/5511999999999?text=Olá%20Josi!%20Quero%20orçamento%20para%20aquecimento%20de%20piscina." target="_blank" class="mt-8 inline-flex items-center gap-2 bg-aqua hover:bg-white text-mariben-dark font-extrabold px-7 py-4 rounded-full transition">
+        <i class="fa-brands fa-whatsapp text-xl"></i> Quero aquecer minha piscina
+      </a>
+      <p class="text-xs text-white/50 mt-2">✓ Avaliação técnica gratuita • ✓ Dimensionamento correto • ✓ Garantia</p>
+    </div>
+
+    <div class="relative">
+      <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?w=800&q=80&auto=format&fit=crop" alt="Piscina aquecida à noite" class="rounded-[24px] shadow-2xl w-full object-cover h-[520px]">
+      <div class="absolute -bottom-6 -left-6 bg-white text-slate-900 rounded-2xl p-5 shadow-xl max-w-[300px]">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-600 grid place-items-center"><i class="fa-solid fa-temperature-high"></i></div>
+          <div>
+            <div class="font-bold text-sm">Piscina aquecida Mariben</div>
+            <div class="text-xs text-slate-500">28°C agora • Cliente em Cotia-SP</div>
+          </div>
+        </div>
+        <div class="mt-3 flex items-center gap-2 text-xs font-medium text-slate-600">
+          <span class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span> Sistema operando • Economia: R$ 180/mês
+        </div>
+      </div>
+      <div class="absolute -top-4 -right-4 bg-gold text-white rounded-2xl px-4 py-3 shadow-xl rotate-2 hidden md:block">
+        <div class="text-xs font-bold tracking-widest">ECONOMIA COMPROVADA</div>
+        <div class="font-extrabold text-lg leading-none">R$ 2.160 / ano</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE JOSI -->
+<section id="sobre" class="py-16 md:py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 md:px-6 grid lg:grid-cols-[420px_1fr] gap-10 items-start">
+    <div class="relative">
+      <div class="bg-gradient-to-br from-mariben-600 to-mariben-900 rounded-[24px] p-1.5 shadow-xl">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80&auto=format&fit=crop&crop=face" alt="Josi - Mariben Piscinas" class="rounded-[20px] w-full h-[460px] object-cover">
+      </div>
+      <div class="absolute -bottom-6 left-6 right-6 bg-white rounded-2xl shadow-xl border border-slate-100 p-4 flex items-center gap-3">
+        <img src="https://cdn.worldvectorlogo.com/logos/bni-1.svg" onerror="this.style.display='none'" alt="BNI" class="w-12 h-12 object-contain hidden">
+        <div class="w-12 h-12 rounded-xl bg-red-600 text-white grid place-items-center font-black text-lg">BNI</div>
+        <div>
+          <div class="font-bold text-sm text-slate-900">Membro BNI Valor</div>
+          <div class="text-xs text-slate-500">Networking e negócios com ética e resultado</div>
+        </div>
+        <div class="ml-auto w-8 h-8 rounded-full bg-emerald-500 text-white grid place-items-center"><i class="fa-solid fa-check text-xs"></i></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="inline-flex items-center gap-2 bg-slate-900 text-white text-xs font-bold tracking-widest px-3 py-1.5 rounded-full">QUEM ESTÁ POR TRÁS DA MARIBEN</div>
+      <h2 class="font-display font-extrabold text-[30px] md:text-[38px] leading-tight text-mariben-dark mt-3">Prazer, sou o Josi.</h2>
+      <p class="text-gold font-bold tracking-widest text-xs mt-1">EMPRESÁRIO • MENTOR DE PISCINEIRO • CCB</p>
+      <p class="text-slate-600 mt-4 leading-relaxed">Há mais de 15 anos transformo quintais em áreas de lazer que valorizam o imóvel e unem a família. Comecei como piscineiro e hoje lidero a <strong class="text-slate-900">Mariben Piscinas</strong>, referência em <strong class="text-slate-900">projetos de alto padrão e aquecimento</strong>.</p>
+      <p class="text-slate-600 mt-3 leading-relaxed">Meu propósito vai além da piscina: ajudo outros piscineiros a venderem melhor, gerirem melhor e lucrarem mais — porque quando o profissional cresce, o cliente final também ganha.</p>
+
+      <div class="grid grid-cols-2 gap-3 mt-6">
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-4">
+          <div class="w-9 h-9 rounded-xl bg-mariben-600 text-white grid place-items-center"><i class="fa-solid fa-bullseye text-sm"></i></div>
+          <div class="font-bold text-sm mt-3">Vendas</div>
+          <div class="text-xs text-slate-500 leading-tight">Técnicas que convertem orçamento em contrato sem empurrar venda</div>
+        </div>
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-4">
+          <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white grid place-items-center"><i class="fa-solid fa-chart-line text-sm"></i></div>
+          <div class="font-bold text-sm mt-3">Gestão</div>
+          <div class="text-xs text-slate-500 leading-tight">Processos, equipe e financeiro sob controle</div>
+        </div>
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-4">
+          <div class="w-9 h-9 rounded-xl bg-amber-500 text-white grid place-items-center"><i class="fa-solid fa-coins text-sm"></i></div>
+          <div class="font-bold text-sm mt-3">Lucro</div>
+          <div class="text-xs text-slate-500 leading-tight">Precificação correta e lucro que fica no bolso</div>
+        </div>
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-4">
+          <div class="w-9 h-9 rounded-xl bg-violet-600 text-white grid place-items-center"><i class="fa-solid fa-diamond text-sm"></i></div>
+          <div class="font-bold text-sm mt-3">Mentoria</div>
+          <div class="text-xs text-slate-500 leading-tight">Formação de piscineiros empresários</div>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="https://instagram.com/maribenpiscinas" target="_blank" class="inline-flex items-center gap-2 bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 text-white font-bold px-6 py-3 rounded-full text-sm">
+          <i class="fa-brands fa-instagram text-lg"></i> Ver Instagram @maribenpiscinas
+        </a>
+        <a href="https://wa.me/5511999999999?text=Olá%20Josi!%20Quero%20conversar%20sobre%20mentoria." target="_blank" class="inline-flex items-center gap-2 bg-slate-900 text-white font-bold px-6 py-3 rounded-full text-sm">
+          Falar com o Josi <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="mt-6 flex items-center gap-4 text-xs text-slate-500 border-t border-slate-100 pt-4">
+        <span class="flex items-center gap-1.5"><i class="fa-solid fa-quote-left text-mariben-600"></i> “Uma piscina bem feita não é custo. É patrimônio.” — Josi</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENTORIA -->
+<section id="mentoria" class="py-16 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 md:px-6">
+    <div class="bg-gradient-to-br from-slate-900 via-mariben-dark to-slate-900 rounded-[28px] p-6 md:p-10 text-white relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-aqua/10 rounded-full blur-[80px]"></div>
+      <div class="relative grid lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 bg-gold text-white text-xs font-extrabold tracking-widest px-3 py-1.5 rounded-full"><i class="fa-solid fa-crown"></i> MENTOR DE PISCINEIRO</div>
+          <h3 class="font-display font-extrabold text-[26px] md:text-[34px] leading-tight mt-3">Piscineiro, pare de<br>trocar tempo por pouco lucro.</h3>
+          <p class="text-white/70 mt-3 leading-relaxed">Eu já estive aí. Hoje ensino o caminho para você vender mais, organizar sua empresa e ter lucro de verdade — sem depender só de indicação.</p>
+          <ul class="mt-5 space-y-2.5 text-sm">
+            <li class="flex gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> Como precificar certo e parar de perder dinheiro</li>
+            <li class="flex gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> Captação de clientes todos os dias (Instagram + WhatsApp)</li>
+            <li class="flex gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> Gestão, equipe e processos que te dão liberdade</li>
+          </ul>
+          <a href="https://wa.me/5511999999999?text=Olá%20Josi!%20Quero%20saber%20sobre%20a%20mentoria%20para%20piscineiros." target="_blank" class="mt-6 inline-flex items-center gap-2 bg-white text-slate-900 font-extrabold px-7 py-3.5 rounded-full">
+            Quero ser mentorado <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <p class="text-xs text-white/50 mt-2">Vagas limitadas • Grupo seleto • Acompanhamento direto</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-slate-900">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-amber-100 text-amber-600 grid place-items-center"><i class="fa-solid fa-trophy"></i></div>
+            <div>
+              <div class="font-bold text-sm">Resultado de mentorados</div>
+              <div class="text-xs text-slate-500">Últimos 12 meses</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-4 mt-5">
+            <div class="bg-slate-50 rounded-xl p-4 text-center border border-slate-100">
+              <div class="font-extrabold text-2xl text-emerald-600">+68%</div>
+              <div class="text-xs font-semibold text-slate-600">faturamento médio</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center border border-slate-100">
+              <div class="font-extrabold text-2xl text-mariben-600">3x</div>
+              <div class="text-xs font-semibold text-slate-600">mais orçamentos</div>
+            </div>
+          </div>
+          <div class="mt-4 bg-slate-900 text-white rounded-xl p-4 flex gap-3">
+            <img src="https://i.pravatar.cc/100?img=68" class="w-10 h-10 rounded-full object-cover">
+            <div class="text-sm">
+              <div class="font-semibold">“Saí de R$ 8k para R$ 31k/mês em 5 meses com a mentoria do Josi.”</div>
+              <div class="text-xs text-white/60 mt-1">— Ricardo, piscineiro em Alphaville</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section id="projetos" class="py-16 md:py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 md:px-6">
+    <div class="flex flex-wrap justify-between items-end gap-4">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-mariben-600/10 text-mariben-700 font-bold text-xs tracking-widest px-3 py-1.5 rounded-full">PORTFÓLIO REAL</div>
+        <h2 class="font-display font-extrabold text-[28px] md:text-[36px] leading-tight text-mariben-dark mt-3">Projetos que viraram<br>cartão-postal</h2>
+      </div>
+      <p class="text-slate-600 max-w-md text-sm leading-relaxed">Cada piscina conta uma história. Veja transformações reais — antes concreto, depois resort particular.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-4 md:gap-5 mt-8">
+      <div class="group relative rounded-[20px] overflow-hidden h-[340px] cursor-pointer">
+        <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=800&q=80&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 p-5 text-white">
+          <div class="text-xs font-bold tracking-widest bg-white/20 backdrop-blur px-2 py-1 rounded-full inline-block">ALPHAVILLE • 42m²</div>
+          <div class="font-bold mt-2">Borda infinita + prainha e spa</div>
+          <div class="text-xs text-white/70">Aquecida • LED RGB • Automação</div>
+        </div>
+      </div>
+      <div class="group relative rounded-[20px] overflow-hidden h-[340px] cursor-pointer">
+        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 p-5 text-white">
+          <div class="text-xs font-bold tracking-widest bg-white/20 backdrop-blur px-2 py-1 rounded-full inline-block">COTIA • 28m²</div>
+          <div class="font-bold mt-2">Compacta com deck e pergolado</div>
+          <div class="text-xs text-white/70">Aquecida • Capa térmica</div>
+        </div>
+      </div>
+      <div class="group relative rounded-[20px] overflow-hidden h-[340px] cursor-pointer">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 p-5 text-white">
+          <div class="text-xs font-bold tracking-widest bg-white/20 backdrop-blur px-2 py-1 rounded-full inline-block">GRANJA VIANA • 35m²</div>
+          <div class="font-bold mt-2">Retangular moderna + cascata</div>
+          <div class="text-xs text-white/70">Pastilha + iluminação cênica</div>
+        </div>
+      </div>
+      <div class="group relative rounded-[20px] overflow-hidden h-[340px] cursor-pointer">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 p-5 text-white">
+          <div class="text-xs font-bold tracking-widest bg-white/20 backdrop-blur px-2 py-1 rounded-full inline-block">SANTANA DE PARNAÍBA • 50m²</div>
+          <div class="font-bold mt-2">Resort em casa - L + bar molhado</div>
+          <div class="text-xs text-white/70">Aquecida • Sal + ozônio</div>
+        </div>
+      </div>
+      <div class="group relative rounded-[20px] overflow-hidden h-[340px] cursor-pointer">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 p-5 text-white">
+          <div class="text-xs font-bold tracking-widest bg-white/20 backdrop-blur px-2 py-1 rounded-full inline-block">SÃO PAULO • 22m²</div>
+          <div class="font-bold mt-2">Piscina pequena, impacto gigante</div>
+          <div class="text-xs text-white/70">Reforma total em 18 dias</div>
+        </div>
+      </div>
+      <div class="group relative rounded-[20px] overflow-hidden h-[340px] cursor-pointer bg-slate-900 flex flex-col items-center justify-center p-6 text-center text-white">
+        <div class="w-14 h-14 rounded-full bg-white/10 grid place-items-center text-xl mb-3"><i class="fa-brands fa-instagram"></i></div>
+        <div class="font-bold">Veja 1.477 projetos no Instagram</div>
+        <div class="text-sm text-white/60 mt-1">Antes, durante e depois de cada obra</div>
+        <a href="https://instagram.com/maribenpiscinas" target="_blank" class="mt-4 bg-white text-slate-900 font-bold px-6 py-2.5 rounded-full text-sm">Abrir Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section class="py-16 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 md:px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 bg-slate-900 text-white font-bold text-xs tracking-widest px-3 py-1.5 rounded-full">COMO FUNCIONA</div>
+      <h2 class="font-display font-extrabold text-[28px] md:text-[36px] leading-tight text-mariben-dark mt-3">Do primeiro WhatsApp<br>ao primeiro mergulho</h2>
+    </div>
+    <div class="grid md:grid-cols-4 gap-6 mt-10">
+      <div class="bg-white rounded-2xl p-6 border border-slate-100 relative">
+        <div class="absolute -top-3 left-6 bg-mariben-600 text-white w-8 h-8 rounded-full grid place-items-center font-bold text-sm">1</div>
+        <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-600 grid place-items-center mt-4"><i class="fa-solid fa-comments"></i></div>
+        <h4 class="font-bold mt-3">Conversa & Visita</h4>
+        <p class="text-sm text-slate-600 mt-1">Entendemos seu sonho, terreno e orçamento. Visita técnica sem custo.</p>
+        <div class="text-xs font-bold text-slate-400 mt-3">24H</div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-slate-100 relative">
+        <div class="absolute -top-3 left-6 bg-mariben-600 text-white w-8 h-8 rounded-full grid place-items-center font-bold text-sm">2</div>
+        <div class="w-10 h-10 rounded-xl bg-violet-100 text-violet-600 grid place-items-center mt-4"><i class="fa-solid fa-cube"></i></div>
+        <h4 class="font-bold mt-3">Projeto 3D</h4>
+        <p class="text-sm text-slate-600 mt-1">Você vê sua piscina pronta antes da obra. Ajustes até ficar perfeita.</p>
+        <div class="text-xs font-bold text-slate-400 mt-3">3 DIAS</div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-slate-100 relative">
+        <div class="absolute -top-3 left-6 bg-mariben-600 text-white w-8 h-8 rounded-full grid place-items-center font-bold text-sm">3</div>
+        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 grid place-items-center mt-4"><i class="fa-solid fa-helmet-safety"></i></div>
+        <h4 class="font-bold mt-3">Obra com Cronograma</h4>
+        <p class="text-sm text-slate-600 mt-1">Equipe própria, obra limpa e atualizações diárias no WhatsApp.</p>
+        <div class="text-xs font-bold text-slate-400 mt-3">15-35 DIAS</div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-slate-100 relative">
+        <div class="absolute -top-3 left-6 bg-emerald-600 text-white w-8 h-8 rounded-full grid place-items-center font-bold text-sm"><i class="fa-solid fa-check"></i></div>
+        <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 grid place-items-center mt-4"><i class="fa-solid fa-water-ladder"></i></div>
+        <h4 class="font-bold mt-3">Entrega & Mergulho</h4>
+        <p class="text-sm text-slate-600 mt-1">Água cristalina, aquecimento regulado e treinamento de uso.</p>
+        <div class="text-xs font-bold text-emerald-600 mt-3">PRONTO!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 md:px-6">
+    <div class="flex flex-wrap justify-between items-end gap-4">
+      <h2 class="font-display font-extrabold text-[26px] md:text-[34px] text-mariben-dark leading-tight">Quem fez, recomenda.<br><span class="text-slate-400 font-semibold text-xl">E posta marcando a gente.</span></h2>
+      <div class="flex items-center gap-2 text-sm bg-slate-900 text-white px-4 py-2 rounded-full"><i class="fa-brands fa-google text-amber-400"></i> 4,9 no Google • 127 avaliações</div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5 mt-8">
+      <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100">
+        <div class="flex gap-1 text-amber-500 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-sm text-slate-700 mt-3 leading-relaxed">“O Josi foi o único que explicou o aquecimento de verdade. Hoje uso a piscina todo dia, até em julho. Obra impecável e sem dor de cabeça.”</p>
+        <div class="flex items-center gap-3 mt-4">
+          <img src="https://i.pravatar.cc/100?img=33" class="w-10 h-10 rounded-full object-cover">
+          <div><div class="font-bold text-sm">Fernanda & Marcos</div><div class="text-xs text-slate-500">Alphaville • Piscina 38m² aquecida</div></div>
+        </div>
+      </div>
+      <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100">
+        <div class="flex gap-1 text-amber-500 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-sm text-slate-700 mt-3 leading-relaxed">“Reformou minha piscina antiga em 16 dias. Parecia outra casa. O pós-venda é absurdo de bom, responde no mesmo dia.”</p>
+        <div class="flex items-center gap-3 mt-4">
+          <img src="https://i.pravatar.cc/100?img=14" class="w-10 h-10 rounded-full object-cover">
+          <div><div class="font-bold text-sm">Roberto Silva</div><div class="text-xs text-slate-500">Granja Viana • Reforma completa</div></div>
+        </div>
+      </div>
+      <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100">
+        <div class="flex gap-1 text-amber-500 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-sm text-slate-700 mt-3 leading-relaxed">“Como piscineiro, a mentoria do Josi virou minha chave. Aprendi a cobrar certo e hoje tenho agenda cheia o mês inteiro.”</p>
+        <div class="flex items-center gap-3 mt-4">
+          <img src="https://i.pravatar.cc/100?img=53" class="w-10 h-10 rounded-full object-cover">
+          <div><div class="font-bold text-sm">Diego Piscinas</div><div class="text-xs text-slate-500">Osasco • Mentorado • +112% faturamento</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-16 bg-slate-50">
+  <div class="max-w-4xl mx-auto px-4 md:px-6">
+    <div class="text-center">
+      <h2 class="font-display font-extrabold text-[26px] md:text-[32px] text-mariben-dark">Dúvidas frequentes</h2>
+      <p class="text-slate-600 text-sm mt-2">Transparência total antes de fechar.</p>
+    </div>
+    <div class="mt-8 space-y-3" id="faq">
+      <details class="bg-white rounded-2xl border border-slate-200 p-5 group open:ring-2 open:ring-mariben-500/10">
+        <summary class="font-semibold cursor-pointer flex justify-between items-center list-none">Quanto custa uma piscina aquecida? <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i></summary>
+        <p class="text-sm text-slate-600 mt-3 leading-relaxed">Depende do tamanho, modelo e sistema de aquecimento. Projetos compactos a partir de R$ 35 mil e médios entre R$ 55-90 mil já com bomba de calor. Fazemos orçamento gratuito e parcelamos em até 12x. O importante é dimensionar certo para não pagar a mais nem de menos.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-slate-200 p-5 group">
+        <summary class="font-semibold cursor-pointer flex justify-between items-center list-none">Quanto gasta de energia por mês? <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i></summary>
+        <p class="text-sm text-slate-600 mt-3 leading-relaxed">Com bomba de calor inverter + capa térmica, média de R$ 120 a R$ 280/mês para manter 30°C, dependendo do tamanho e uso. Muito menos que aquecimento a gás ou resistência. Na visita, calculamos seu consumo estimado.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-slate-200 p-5 group">
+        <summary class="font-semibold cursor-pointer flex justify-between items-center list-none">Dá para aquecer uma piscina já pronta? <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i></summary>
+        <p class="text-sm text-slate-600 mt-3 leading-relaxed">Sim! É nossa especialidade. Instalamos o sistema sem quebrar a piscina, apenas com conexão na casa de máquinas. Em 1 a 2 dias sua piscina vira aquecida.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-slate-200 p-5 group">
+        <summary class="font-semibold cursor-pointer flex justify-between items-center list-none">Qual a garantia? <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i></summary>
+        <p class="text-sm text-slate-600 mt-3 leading-relaxed">Estrutura com garantia, equipamentos com garantia de fábrica (até 3 anos) e garantia de execução da Mariben. Além disso, suporte pós-venda via WhatsApp direto com o Josi.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL + CONTATO -->
+<section id="contato" class="py-16 bg-mariben-dark text-white relative overflow-hidden">
+  <div class="absolute inset-0 opacity-20" style="background: radial-gradient(600px 300px at 20% 0%, #00d4ff 0%, transparent 60%)"></div>
+  <div class="relative max-w-7xl mx-auto px-4 md:px-6">
+    <div class="bg-gradient-to-br from-white to-slate-50 rounded-[28px] p-6 md:p-10 text-slate-900 grid lg:grid-cols-2 gap-8 items-center shadow-2xl">
+      <div>
+        <h2 class="font-display font-extrabold text-[28px] md:text-[38px] leading-tight text-mariben-dark">Pronto para transformar<br>seu quintal em resort?</h2>
+        <p class="text-slate-600 mt-3 leading-relaxed">Fale agora direto com o Josi no WhatsApp. Resposta em minutos, orçamento gratuito e sem compromisso.</p>
+        <div class="mt-6 space-y-3 text-sm">
+          <div class="flex items-center gap-3"><span class="w-9 h-9 rounded-xl bg-emerald-500 text-white grid place-items-center"><i class="fa-brands fa-whatsapp"></i></span> <div><div class="font-bold">WhatsApp direto com o Josi</div><div class="text-slate-500">(11) 9 9999-9999 • Atendimento seg a sáb, 7h-19h</div></div></div>
+          <div class="flex items-center gap-3"><span class="w-9 h-9 rounded-xl bg-gradient-to-r from-purple-600 to-pink-500 text-white grid place-items-center"><i class="fa-brands fa-instagram"></i></span> <div><div class="font-bold">@maribenpiscinas</div><div class="text-slate-500">1.477 posts • 9.236 seguidores</div></div></div>
+          <div class="flex items-center gap-3"><span class="w-9 h-9 rounded-xl bg-slate-900 text-white grid place-items-center"><i class="fa-solid fa-location-dot"></i></span> <div><div class="font-bold">Atendemos Grande SP e interior</div><div class="text-slate-500">Visita técnica gratuita na sua casa</div></div></div>
+        </div>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="https://wa.me/5511999999999?text=Olá%20Josi!%20Quero%20transformar%20meu%20quintal%20em%20resort.%20Vim%20pelo%20site." target="_blank" class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#128C7E] text-white font-extrabold px-8 py-4 rounded-full shadow-lg transition text-[15px]">
+            <i class="fa-brands fa-whatsapp text-xl"></i> Chamar no WhatsApp agora
+          </a>
+          <a href="tel:+5511999999999" class="inline-flex items-center gap-2 bg-slate-900 text-white font-bold px-7 py-4 rounded-full">
+            <i class="fa-solid fa-phone"></i> Ligar agora
+          </a>
+        </div>
+        <p class="text-xs text-slate-400 mt-3">🔒 Seus dados estão seguros. Respeitamos sua privacidade.</p>
+      </div>
+      <div class="bg-slate-900 rounded-[20px] p-6 text-white relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 w-48 h-48 bg-aqua/20 rounded-full blur-2xl"></div>
+        <h4 class="font-bold text-lg relative">Peça seu orçamento em 30 segundos</h4>
+        <p class="text-sm text-white/60 mt-1 relative">Preencha e abrimos seu WhatsApp já com mensagem pronta.</p>
+        <form id="leadForm2" class="mt-5 space-y-3 relative">
+          <input required type="text" placeholder="Seu nome" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-sm placeholder:text-white/50 focus:outline-none focus:border-aqua">
+          <input required type="tel" placeholder="Seu WhatsApp" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-sm placeholder:text-white/50 focus:outline-none focus:border-aqua">
+          <select class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-aqua text-white/80">
+            <option class="text-slate-900">Quero construir piscina aquecida</option>
+            <option class="text-slate-900">Quero aquecer minha piscina existente</option>
+            <option class="text-slate-900">Quero banheira/spa</option>
+            <option class="text-slate-900">Sou piscineiro e quero mentoria</option>
+          </select>
+          <button type="submit" class="w-full bg-aqua hover:bg-white text-mariben-dark font-extrabold py-3.5 rounded-xl transition">Enviar no WhatsApp <i class="fa-solid fa-paper-plane ml-1"></i></button>
+        </form>
+        <div class="mt-4 flex items-center gap-2 text-xs text-white/50">
+          <i class="fa-solid fa-shield-halved text-emerald-400"></i> Atendimento humano, sem robô. Você fala direto com o Josi.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#02101d] text-white/70 py-10">
+  <div class="max-w-7xl mx-auto px-4 md:px-6">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-mariben-600 to-mariben-900 grid place-items-center text-white font-display font-bold">M</div>
+          <div class="leading-tight">
+            <div class="font-display font-extrabold text-white">MARIBEN PISCINAS</div>
+            <div class="text-[10px] tracking-widest">JOSI • CCB</div>
+          </div>
+        </div>
+        <p class="text-sm mt-3 leading-relaxed">Projetos de piscinas que transformam ambientes. Especialista em aquecimento. Empresário e Mentor de Piscineiros.</p>
+        <div class="flex gap-2 mt-4">
+          <a href="https://instagram.com/maribenpiscinas" target="_blank" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 grid place-items-center transition"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/5511999999999" target="_blank" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 grid place-items-center transition"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 grid place-items-center transition"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 grid place-items-center transition"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="font-bold text-white text-sm">Serviços</div>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="#servicos" class="hover:text-white transition">Projetos de piscinas</a></li>
+          <li><a href="#aquecimento" class="hover:text-white transition">Aquecimento</a></li>
+          <li><a href="#servicos" class="hover:text-white transition">Banheiras e Spas</a></li>
+          <li><a href="#servicos" class="hover:text-white transition">Reformas</a></li>
+          <li><a href="#servicos" class="hover:text-white transition">Iluminação e automação</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-bold text-white text-sm">Empresa</div>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="#sobre" class="hover:text-white transition">Sobre o Josi</a></li>
+          <li><a href="#mentoria" class="hover:text-white transition">Mentoria para Piscineiros</a></li>
+          <li><a href="#projetos" class="hover:text-white transition">Portfólio</a></li>
+          <li><a href="#" class="hover:text-white transition">BNI Valor</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-bold text-white text-sm">Contato</div>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li class="flex gap-2"><i class="fa-brands fa-whatsapp text-emerald-400 mt-1"></i> (11) 9 9999-9999</li>
+          <li class="flex gap-2"><i class="fa-solid fa-envelope text-aqua mt-1"></i> contato@maribenpiscinas.com.br</li>
+          <li class="flex gap-2"><i class="fa-solid fa-location-dot text-gold mt-1"></i> Grande São Paulo e região<br>Atendemos em todo Brasil para mentoria</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 mt-8 pt-6 flex flex-wrap justify-between gap-3 text-xs">
+      <span>© 2026 Mariben Piscinas • Josi | CCB. Todos os direitos reservados.</span>
+      <span class="flex gap-4"><a href="#" class="hover:text-white">Política de Privacidade</a> <a href="#" class="hover:text-white">Termos</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/5511999999999?text=Olá%20Josi!%20Vim%20pelo%20site%20da%20Mariben%20Piscinas." target="_blank" class="fixed bottom-5 right-5 w-14 h-14 bg-[#25D366] hover:bg-[#128C7E] text-white rounded-full shadow-2xl grid place-items-center text-2xl z-50 transition hover:scale-105">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full border-2 border-white animate-pulse"></span>
+</a>
+
+<script>
+const btn = document.getElementById('menuBtn');
+const menu = document.getElementById('mobileMenu');
+btn?.addEventListener('click', ()=> menu.classList.toggle('hidden'));
+document.querySelectorAll('#mobileMenu a').forEach(a=> a.addEventListener('click', ()=> menu.classList.add('hidden')));
+
+function handleLead(e){
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  const nome = e.target.querySelector('input[type="text"]').value || '';
+  const tel = e.target.querySelector('input[type="tel"]').value || '';
+  const sel = e.target.querySelector('select')?.value || '';
+  const msg = `Olá Josi! Sou ${nome} (${tel}). Vim pelo site da Mariben Piscinas. Interesse: ${sel}. Quero um orçamento!`;
+  window.open(`https://wa.me/5511999999999?text=${encodeURIComponent(msg)}`,'_blank');
+}
+document.getElementById('leadForm')?.addEventListener('submit', handleLead);
+document.getElementById('leadForm2')?.addEventListener('submit', handleLead);
+
+// header shadow on scroll
+const header = document.getElementById('header');
+window.addEventListener('scroll', ()=>{
+  if(window.scrollY>10) header.classList.add('shadow-md');
+  else header.classList.remove('shadow-md');
+});
+</script>
+</body>
+</html>
